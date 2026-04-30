@@ -1,0 +1,92 @@
+export const careers = [
+    {
+        id: 1,
+        title: 'Senior Cardiologist',
+        department: 'Cardiology',
+        type: 'Full-time',
+        location: 'Bangalore',
+        experience: '8+ years',
+        posted: '2024-10-10',
+        description:
+            'We are looking for an experienced Senior Cardiologist to join our growing cardiac care team. The ideal candidate will have expertise in interventional cardiology and will be responsible for managing complex cardiac cases, leading the team, and contributing to our research initiatives.',
+        requirements: [
+            'MD / DM in Cardiology from a recognized institution',
+            'Minimum 8 years of post-qualification experience',
+            'Fellowship in interventional cardiology preferred',
+            'Valid MCI/NMC registration',
+            'Excellent communication and team leadership skills',
+        ],
+    },
+    {
+        id: 2,
+        title: 'Staff Nurse — ICU',
+        department: 'Critical Care',
+        type: 'Full-time',
+        location: 'Bangalore',
+        experience: '2+ years',
+        posted: '2024-10-08',
+        description:
+            'We are recruiting dedicated Staff Nurses for our Intensive Care Unit. Candidates with experience in critical care nursing and a passion for patient welfare are encouraged to apply.',
+        requirements: [
+            'B.Sc Nursing or GNM from a recognized institution',
+            'Valid State Nursing Council registration',
+            'Minimum 2 years ICU nursing experience',
+            'BLS / ACLS certification preferred',
+            'Ability to work in rotating shifts',
+        ],
+    },
+    {
+        id: 3,
+        title: 'Medical Laboratory Technician',
+        department: 'Pathology',
+        type: 'Full-time',
+        location: 'Bangalore',
+        experience: '1+ years',
+        posted: '2024-10-01',
+        description:
+            'We are looking for a skilled Medical Laboratory Technician to handle sample processing, conduct tests, and ensure accuracy and timeliness of lab results. The candidate will work closely with our pathology and clinical teams.',
+        requirements: [
+            'B.Sc / Diploma in Medical Laboratory Technology',
+            'Proficiency in hematology, biochemistry, and microbiology tests',
+            'Experience with automated lab equipment',
+            'Attention to detail and accuracy',
+            'Ability to handle high volumes with efficiency',
+        ],
+    },
+    {
+        id: 4,
+        title: 'Healthcare Administrator',
+        department: 'Administration',
+        type: 'Full-time',
+        location: 'Bangalore',
+        experience: '3+ years',
+        posted: '2024-09-25',
+        description:
+            'We are seeking a qualified Healthcare Administrator to oversee day-to-day hospital operations, coordinate between departments, manage patient flow, and ensure compliance with healthcare regulations.',
+        requirements: [
+            'MBA in Hospital Administration or equivalent',
+            'Minimum 3 years in healthcare administration',
+            'Strong organizational and communication skills',
+            'Experience with HMIS software',
+            'Knowledge of NABH / JCI accreditation standards preferred',
+        ],
+    },
+    {
+        id: 5,
+        title: 'Physiotherapist',
+        department: 'Rehabilitation',
+        type: 'Full-time',
+        location: 'Bangalore',
+        experience: '2+ years',
+        posted: '2024-09-20',
+        description:
+            'We are hiring an experienced Physiotherapist to work with our orthopedic, neurological, and cardiac rehabilitation patients. The candidate will develop and implement individualized rehabilitation programs.',
+        requirements: [
+            'B.Sc or M.Sc in Physiotherapy',
+            'Valid state registration',
+            'Experience in musculoskeletal and neurological physiotherapy',
+            'Knowledge of modern rehabilitation techniques',
+            'Empathetic patient-centered approach',
+        ],
+    },
+]

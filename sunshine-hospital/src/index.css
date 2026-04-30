@@ -1,0 +1,64 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+    :root {
+        /* Twitter / tweakcn theme - light mode */
+        --background: 0 0% 100%;
+        --foreground: 210 11% 13%;
+
+        --card: 0 0% 100%;
+        --card-foreground: 210 11% 13%;
+
+        --popover: 0 0% 100%;
+        --popover-foreground: 210 11% 13%;
+
+        --primary: 203 86% 53%;
+        --primary-foreground: 0 0% 100%;
+
+        --secondary: 210 40% 96%;
+        --secondary-foreground: 210 11% 13%;
+
+        --muted: 210 40% 96%;
+        --muted-foreground: 215 16% 47%;
+
+        --accent: 203 100% 95%;
+        --accent-foreground: 203 86% 35%;
+
+        --destructive: 354 85% 57%;
+        --destructive-foreground: 0 0% 100%;
+
+        --border: 214 32% 91%;
+        --input: 214 32% 91%;
+        --ring: 203 86% 53%;
+
+        --radius: 0.5rem;
+
+        --chart-1: 203 86% 53%;
+        --chart-2: 160 84% 36%;
+        --chart-3: 43 96% 56%;
+        --chart-4: 142 76% 36%;
+        --chart-5: 336 84% 57%;
+
+        --sidebar-background: 0 0% 100%;
+        --sidebar-foreground: 210 11% 13%;
+        --sidebar-primary: 203 86% 53%;
+        --sidebar-primary-foreground: 0 0% 100%;
+        --sidebar-accent: 203 100% 95%;
+        --sidebar-accent-foreground: 203 86% 35%;
+        --sidebar-border: 214 32% 91%;
+        --sidebar-ring: 203 86% 53%;
+    }
+}
+
+@layer base {
+    * {
+        @apply border-border;
+    }
+
+    body {
+        @apply bg-background text-foreground;
+        font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, sans-serif;
+    }
+}
